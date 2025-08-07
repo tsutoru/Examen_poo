@@ -17,7 +17,7 @@ public class LesMatchsOfficiels extends Match {
         NombreDePointsGagner2 = nombreDePointsGagner2;
     }
 
-    public void finish(){
+    void finish(){
         SommeDesPoints1 = NombreDePointsGagner1 +NombreDePoints1;
         SommeDesPoints2 = NombreDePoints2 + NombreDePointsGagner2;
 

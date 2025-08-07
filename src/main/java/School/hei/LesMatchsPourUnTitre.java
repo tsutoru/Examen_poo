@@ -18,7 +18,7 @@ public class LesMatchsPourUnTitre extends Match {
         SommeDesPoints2 = sommeDesPoints2;
     }
 
-    public void Finish(){
+    void Finish(){
         if (SommeDesPoints1 == SommeDesPoints2){
             System.out.println("Egaliter");
         }
