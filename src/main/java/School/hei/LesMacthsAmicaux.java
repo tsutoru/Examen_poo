@@ -8,4 +8,8 @@ public class LesMacthsAmicaux extends Match {
         super(id, combattants, lieu, date);
     }
 
+    public void finish(){
+        System.out.println("LesMacthsAmicaux finish");
+    }
+
 }
